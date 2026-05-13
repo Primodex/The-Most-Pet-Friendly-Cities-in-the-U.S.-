@@ -250,14 +250,161 @@
   }
   .ppi-footer-meta { color: #1A1F2E; margin-bottom: 6px; }
 
+  /* Article copy */
+  .ppi-lede {
+    margin: 24px 32px 4px 32px;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #1A1F2E;
+  }
+  .ppi-lede p { margin-bottom: 14px; }
+  .ppi-lede p:last-child { margin-bottom: 0; }
+
+  .ppi-takeaways {
+    margin: 22px 32px 8px 32px;
+    padding: 20px 24px;
+    background: #F7F4EE;
+    border-left: 6px solid #F3A712;
+    border-radius: 4px;
+  }
+  .ppi-takeaways-label {
+    font-family: 'DM Serif Display', Georgia, serif;
+    color: #0A2A4B;
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  .ppi-takeaways ul {
+    margin: 0; padding: 0;
+    list-style: none;
+  }
+  .ppi-takeaways li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    line-height: 1.55;
+    color: #1A1F2E;
+  }
+  .ppi-takeaways li:last-child { margin-bottom: 0; }
+  .ppi-takeaways li::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 8px;
+    width: 8px; height: 8px;
+    background: #F3A712;
+    border-radius: 50%;
+  }
+
+  .ppi-section {
+    margin: 28px 32px 0 32px;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #1A1F2E;
+  }
+  .ppi-section h2 {
+    font-family: 'DM Serif Display', Georgia, serif;
+    color: #0A2A4B;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.25;
+    margin-bottom: 4px;
+  }
+  .ppi-section h3 {
+    font-size: 13px;
+    font-weight: 700;
+    color: #5D6B80;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .ppi-section p { margin-bottom: 14px; }
+  .ppi-section ul {
+    margin: 0 0 14px 0;
+    padding: 0;
+    list-style: none;
+  }
+  .ppi-section ul li {
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 8px;
+    font-size: 14.5px;
+    line-height: 1.55;
+  }
+  .ppi-section ul li::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 9px;
+    width: 6px; height: 6px;
+    background: #0A2A4B;
+    border-radius: 50%;
+  }
+
+  .ppi-meaning {
+    margin: 6px 0 16px 0;
+    padding: 14px 18px;
+    background: #FAFBFC;
+    border-left: 3px solid #0A2A4B;
+    border-radius: 0 4px 4px 0;
+  }
+  .ppi-meaning-label {
+    font-size: 10px;
+    font-weight: 700;
+    color: #0A2A4B;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .ppi-meaning p {
+    font-size: 14px;
+    line-height: 1.55;
+    color: #1A1F2E;
+    margin: 0;
+  }
+  .ppi-meaning p + p { margin-top: 8px; }
+
+  .ppi-methodology {
+    margin: 28px 32px 0 32px;
+    padding: 18px 22px;
+    background: #FAFBFC;
+    border-radius: 4px;
+    font-size: 13px;
+    line-height: 1.55;
+    color: #1A1F2E;
+  }
+  .ppi-methodology h3 {
+    font-family: 'DM Serif Display', Georgia, serif;
+    color: #0A2A4B;
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 8px;
+  }
+  .ppi-methodology ul {
+    margin: 8px 0 8px 0; padding: 0; list-style: none;
+  }
+  .ppi-methodology li {
+    position: relative;
+    padding-left: 16px;
+    margin-bottom: 5px;
+  }
+  .ppi-methodology li::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 9px;
+    width: 5px; height: 5px;
+    background: #F3A712;
+    border-radius: 50%;
+  }
+
   /* Responsive */
   @media (max-width: 700px) {
     .ppi-header { padding: 20px 20px; }
     .ppi-title { font-size: 20px; }
-    .ppi-hero, .ppi-controls, .ppi-table-wrap, .ppi-legend, .ppi-footer, .ppi-pagination {
+    .ppi-hero, .ppi-controls, .ppi-table-wrap, .ppi-legend, .ppi-footer, .ppi-pagination,
+    .ppi-lede, .ppi-takeaways, .ppi-section, .ppi-methodology {
       margin-left: 16px; margin-right: 16px;
     }
     .ppi-th-unit { display: none; }
+    .ppi-section h2 { font-size: 19px; }
   }
 </style>
 </head>
@@ -272,6 +419,24 @@
       <div class="ppi-eyebrow">The Pawprint Index</div>
       <h1 class="ppi-title">America&rsquo;s Most Pet-Friendly Cities</h1>
     </div>
+  </div>
+
+  <!-- LEDE -->
+  <div class="ppi-lede">
+    <p>More than two-thirds of U.S. households now include a pet, and where those households live increasingly factors into the decision to move. Walkable streets, accessible dog parks, top-rated veterinary care, pet-welcoming businesses, and rentals that don't penalize owning a dog or a cat have all become real housing-market signals.</p>
+    <p>To see how these factors compare across the country, we built the Pawprint Index. It ranks 49 of the largest U.S. cities on five equally weighted measures, each normalized to a 0&ndash;100 scale and averaged into a composite score. Tampa leads the ranking at 76.4, the only city to clear 70. The gap from the top to the bottom isn't driven by any single category. The cities that rise are the ones that avoid a weak link.</p>
+  </div>
+
+  <!-- KEY TAKEAWAYS -->
+  <div class="ppi-takeaways">
+    <div class="ppi-takeaways-label">Key Takeaways</div>
+    <ul>
+      <li>Tampa, FL ranks first overall without leading any single category. It earns top-quintile marks on four of the five metrics and avoids a bottom-tier score on any of them.</li>
+      <li>5 of the top 10 cities sit in the South and 4 are in the West. Not a single Northeast city cracks the top 20.</li>
+      <li>Walkability and dog park density don't move together. New York and Philadelphia both score 99 or higher on Walk Score but rank in the bottom 40% for dog parks per resident.</li>
+      <li>Pet-friendly rentals don't predict the overall ranking on their own. Five of the 10 lowest-ranked cities still allow pets in more than 80% of listings; what holds them back is a combination of low walkability, sparse dog parks, or limited access to top-rated vets.</li>
+      <li>Boston is the highest-walkability city to land in the bottom 10. Its 29% pet-friendly rental share is the lowest in the index and about 23 points below Long Beach, the next-lowest figure among any top-10 ranked city.</li>
+    </ul>
   </div>
 
   <!-- CONTROLS -->
@@ -315,13 +480,92 @@
     </span>
   </div>
 
-  <!-- FOOTER -->
-  <div class="ppi-footer">
-    <div class="ppi-footer-left">
-      <div class="ppi-footer-label">Source</div>
-      <div class="ppi-footer-meta">MetLife Pet Insurance Pawprint Index, 2026.</div>
-      <div>Composite of 5 factors, equally weighted on a 0 to 100 scale: Walk Score (walkscore.com), dog parks per 100K residents (OpenStreetMap), high-rated vets per 100K (Yelp, 4.5 stars and up), pet-friendly businesses per 100K (Yelp), and share of rental listings allowing pets (Zillow). 49 cities included; population data from U.S. Census Bureau.</div>
+  <!-- ANALYSIS -->
+  <div class="ppi-section">
+    <h2>Tampa Wins by Being Balanced, Not Best</h2>
+    <p>A common pattern in city rankings is that the winner runs away with one or two categories. The Pawprint Index does not work that way. Tampa places first overall without leading any individual metric. It earns top-quintile marks in dog parks (5.95 per 100K residents), top-rated vets (29.75 per 100K), pet-friendly businesses (1,016 per 100K), and pet-friendly rentals (85%). Its weakest score is a Walk Score of 87, which still beats Mesa, Raleigh, and Virginia Beach.</p>
+    <p>The cities that win one category often pay for it in another. San Francisco posts a perfect 100 Walk Score and ranks 16th overall, undercut by 7.05 top-rated vets per 100K and a 60.5% pet-friendly rental share. New York matches the same 100 Walk Score and lands 39th, weighed down by 1.20 top-rated vets per 100K, the lowest figure in the dataset after El Paso.</p>
+    <div class="ppi-meaning">
+      <div class="ppi-meaning-label">What This Means</div>
+      <p>Pet-friendliness is a portfolio problem, not a category contest. A city can be excellent for daily walks and still fail an owner at the rental search, the vet office, or the dog park gate. The cities that finish near the top of the index are the ones without a glaring weak link.</p>
     </div>
+  </div>
+
+  <div class="ppi-section">
+    <h2>The Geography of Pet-Friendliness</h2>
+    <p>Climate and density do most of the heavy lifting in the rankings. Nine of the top 10 cities sit in the South or West, where outdoor weather runs longer and housing tends to be newer and less dense than in the Northeast. The same regions account for the highest pet-friendly rental shares in the country: Dallas (93%), Austin (91%), Charlotte (91%), Raleigh (90%), and Denver (90%) all clear 90%.</p>
+    <p>The Northeast tells the opposite story. Boston (40th), Philadelphia (32nd), and New York (39th) all post Walk Scores at or above 99, but their pet-friendly rental shares run from 29% to 64%. Boston in particular shows how a single weak metric can pull a city down. It has the best Walk Score in the bottom 10 and a respectable 3.97 dog parks per 100K residents, but only 29% of its rental listings allow pets &mdash; the lowest figure in the index.</p>
+    <div class="ppi-meaning">
+      <div class="ppi-meaning-label">What This Means</div>
+      <p>For pet owners weighing a move, climate and the age of the local housing stock tend to predict rental flexibility more reliably than any single amenity. Older, denser housing in the Northeast skews toward no-pet policies. Newer multifamily inventory in Sunbelt cities is far more likely to advertise as pet-friendly.</p>
+    </div>
+  </div>
+
+  <div class="ppi-section">
+    <h2>The Vet Desert Problem</h2>
+    <p>The widest spread in the index is in top-rated veterinary care. Tampa has 29.75 top-rated vets per 100,000 residents. New York has 1.20. That is a 25x difference inside the same dataset, and it is the single best explanation for why otherwise strong cities slip in the rankings.</p>
+    <p>A few patterns stand out:</p>
+    <ul>
+      <li>California cities are notably strong on vet density. Long Beach (24.0), Oakland (23.3), and Sacramento (16.5) all land in the top 7. Only Oakland and Long Beach finish in the overall top 10, held back by limited pet-friendly rentals and thin dog park counts.</li>
+      <li>Mesa, AZ is the clearest outlier in the entire index. Its 25.99 top-rated vets per 100K residents is the second-highest in the country, but its Walk Score of 65 is the second-lowest. It still finishes 15th overall, pulled up almost entirely by vet density and an 86% pet-friendly rental share.</li>
+      <li>The four lowest cities for top-rated vets &mdash; El Paso, New York, Chicago, and Houston &mdash; all finish in the bottom half of the index, regardless of how they perform on walkability or businesses.</li>
+    </ul>
+    <div class="ppi-meaning">
+      <div class="ppi-meaning-label">What This Means</div>
+      <p>Vet access is the metric most likely to surprise owners after a move. Walk Score and rental policy are easy to research before signing a lease. Whether a city has enough highly rated veterinary clinics within a short drive only becomes obvious after the first urgent visit. Owners relocating from a dense Northeast metro to a Sunbelt one tend to gain on this front. Those moving in the opposite direction tend to lose.</p>
+    </div>
+  </div>
+
+  <div class="ppi-section">
+    <h2>Where Small Differences Matter Most</h2>
+    <p>The middle of the index, ranks 11 through 30, is the tightest band in the data. Composite scores cluster between 36 and 58, which means a single category swing can move a city five or ten places. Charlotte (11th), Sacramento (12th), Minneapolis (13th), and Seattle (14th) sit within two and a half points of one another. Las Vegas (21st), Columbus (22nd), and Tucson (23rd) are separated by less than a point and a half.</p>
+    <p>Pet-friendly rental share is the most useful tiebreaker in this band. Cities with rental shares above 85% (Charlotte at 91%, Mesa at 86%, Raleigh at 90%) tend to finish above otherwise comparable cities with rental shares below 75% (Sacramento at 73%, Minneapolis at 73%, Seattle at 78%).</p>
+    <div class="ppi-meaning">
+      <div class="ppi-meaning-label">What This Means</div>
+      <p>For owners choosing between similarly sized metros, the rental market is the highest-leverage category to study. A 10-point swing in pet-friendly listings often translates into a five- or six-place change in the overall ranking. Walkability and pet-friendly business density move the needle far less in the middle of the pack.</p>
+    </div>
+  </div>
+
+  <div class="ppi-section">
+    <h2>Why the Bottom Looks the Way It Does</h2>
+    <p>Five cities finish below a composite score of 30. Each lags for a different reason, but the pattern is consistent: a single very weak category, paired with one or two below-average ones, is enough to pull a city under.</p>
+    <ul>
+      <li><strong>Fresno (49th, score 13.1):</strong> Bottom-quintile on four of five categories. Pet-friendly rental share of 35% is the lowest in the index outside Boston, and 0.55 dog parks per 100K residents is the second-lowest in the country.</li>
+      <li><strong>Memphis (48th, score 24.4):</strong> Bottom-quintile on three of five categories. Only 0.95 dog parks and 158 pet-friendly businesses per 100K residents.</li>
+      <li><strong>El Paso (47th, score 24.5):</strong> Lowest top-rated vet count in the dataset (1.18 per 100K) and the lowest pet-friendly business density (100 per 100K).</li>
+      <li><strong>Milwaukee (46th, score 28.7):</strong> A Walk Score of 94 is wasted by 1.06 dog parks per 100K, 4.79 top-rated vets per 100K, and a 50% pet-friendly rental share.</li>
+      <li><strong>Virginia Beach (45th, score 29.1):</strong> The lowest Walk Score in the dataset (60), paired with 2.18 dog parks per 100K.</li>
+    </ul>
+    <div class="ppi-meaning">
+      <div class="ppi-meaning-label">What This Means</div>
+      <p>The cities at the bottom of the index are not uniformly bad for pets. They are concentrated rather than balanced. An arriving owner can usually find one decent amenity, but rarely the full set. That makes these cities workable for owners with specific routines and harder for those who want flexibility.</p>
+    </div>
+  </div>
+
+  <div class="ppi-section">
+    <h2>How to Read the Pawprint Index</h2>
+    <p>The composite score is a starting point, not a verdict. Owners who weight categories differently can produce a very different top 10:</p>
+    <ul>
+      <li><strong>Walkability first:</strong> Portland, Seattle, Baltimore, Chicago, San Francisco, New York.</li>
+      <li><strong>Vet density first:</strong> Tampa, Mesa, Long Beach, Oakland, Kansas City, Denver.</li>
+      <li><strong>Pet-friendly rentals first:</strong> Dallas, Austin, Charlotte, Raleigh, Denver, Colorado Springs.</li>
+      <li><strong>Dog parks first:</strong> Nashville, Austin, Charlotte, Tampa, Tucson, Atlanta.</li>
+    </ul>
+    <p>That is why the sortable table above is a better tool than any single ranked list. Pet owners weigh a long walk, a clinic visit, a brewery patio, and a lease clause differently. The index quantifies all five so the trade-offs are explicit.</p>
+  </div>
+
+  <!-- METHODOLOGY -->
+  <div class="ppi-methodology">
+    <h3>Methodology</h3>
+    <p>The Pawprint Index ranks 49 large U.S. cities on five equally weighted factors, each normalized to a 0&ndash;100 scale and averaged into a composite score:</p>
+    <ul>
+      <li>Walk Score (walkscore.com)</li>
+      <li>Dog parks per 100,000 residents (OpenStreetMap)</li>
+      <li>Top-rated veterinary clinics per 100,000 residents, defined as 4.5 stars or higher (Yelp)</li>
+      <li>Pet-friendly businesses per 100,000 residents (Yelp)</li>
+      <li>Share of rental listings that allow pets (Zillow)</li>
+    </ul>
+    <p>Population data is drawn from the U.S. Census Bureau. Source: MetLife Pet Insurance Pawprint Index, 2026.</p>
   </div>
 
 </div>
